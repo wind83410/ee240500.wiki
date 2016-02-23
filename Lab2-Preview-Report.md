@@ -12,7 +12,7 @@
 * **Questions about the topic or the lab** <br/>
 　　為什麼可以在核心尚未載入的狀態下，透過kermit去操作板子呢？
 
-##File system
+###File system
 * **Introduction** <br/>
 　　File system 是用來管理資料夾的資料和在儲存裝置或是網路上檔案的系統。File system 連結檔案的操作介面 (視窗) 和儲存裝置，讓在介面上的操作得以適當的變更儲存狀態，使用者不必找到精確的記憶體位置去做變更。其中跟開機最相關的是 Root file system，裡面包含操控硬體的硬體驅動程式，被Boot loader載入的核心接著載入 (mount) 它以控制硬體。其可以從各種儲存裝置的分割載入（硬碟、SD卡等），亦可透過 NFS protocol從網路載入。
 * **Related part of lab** <br/>
