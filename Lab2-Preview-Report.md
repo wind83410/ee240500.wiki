@@ -17,5 +17,5 @@
 　　File system 是用來管理資料夾的資料和在儲存裝置或是網路上檔案的系統。File system 連結檔案的操作介面 (視窗) 和儲存裝置，讓在介面上的操作得以適當的變更儲存狀態，使用者不必找到精確的記憶體位置去做變更。其中跟開機最相關的是 Root file system，裡面包含操控硬體的硬體驅動程式，被Boot loader載入的核心接著載入 (mount) 它以控制硬體。其可以從各種儲存裝置的分割載入（硬碟、SD卡等），亦可透過 NFS protocol從網路載入。
 * **Related part of lab** <br/>
 　　本次實驗雖著重操作不同的開機模式，不過 File system 的概念也是理解開機過程中不可或缺的一環。而在實驗操作中，核心和 Root file system 是一起安裝到 SD 卡上的。
-* **Questions about the topic or the lab**
+* **Questions about the topic or the lab** <br/>
 　　相關資料中有提到在Unix系統裡，所有應用程式和使用者都能看到「檔案與資料的全域單一階層架構」(a single global hierarchy of files and directories)，不太理解那是什麼。
