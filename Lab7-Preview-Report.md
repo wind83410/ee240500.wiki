@@ -1,7 +1,7 @@
 #Lab7 Preview Report
 <h3>Topics</h3>
-*    [Source code debugger](#source-code-debugger)
 *    [System emulator](#system-emulator)
+*    [Source code debugger](#source-code-debugger)
 
 <h3 id="SystemEmu">System Emulator</h3>
 　　Emulator 是能讓一個計算機系統去模擬 ("emulate") 另外一種計算機系統的硬體或軟體，其中模擬者稱為 host，而被模擬者稱作 guest。只要是專為 guest 設計給的軟體在 Emulator 上都可以使用。比如小時候常用來玩 GAMEBOY 遊戲的 GBA Emulator，以及 Virtual Machine 等。
@@ -22,4 +22,7 @@
 
     *    Emulator 的執行環境必須要比該系統被實際使用的執行環境要來得好。 
 
-<h3 id="SourceCodeDebug">Source code Debugger</h3>
+<h4>Related part of the lab</h4>
+
+<h3>Source code Debugger</h3>
+　　Source code Debugger 是專門找程式碼本身錯誤的程式。它可以在找出錯誤之後，將錯誤類型和錯誤位置顯示給程式開發者看；有的可以用於分析宣告的變數狀態、呼叫函數的次數、資料的流量控制等；此外，它能夠設立中止點 (breakpoint) 讓程式到進行到某個步驟即暫停，並逐行執行 (execute a line at a time)，開發者可以緩慢逼近錯誤發生的時機，並且有更多資訊可以找出錯誤的原因。如欲啟動，通常會加在編譯指令裡。
