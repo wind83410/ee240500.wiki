@@ -1,3 +1,4 @@
+#Lab7 Preview Report
 <h3>Topics</h3>
 *    [Source code debugger](#source-code-debugger)
 *    [System emulator](#system-emulator)
