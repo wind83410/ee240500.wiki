@@ -23,7 +23,7 @@
     *    Emulator 的執行環境必須要比該系統被實際使用的執行環境要來得好。 
 
 **Related part of the lab**<br/>
-
+　　本次實驗用 QENU 去模擬 ARM 平台，在其上架設 GDB Server 讓使用者可以透過 GDB 連線來除錯。
 <h3>Source code Debugger</h3>
 　　Source code Debugger 是專門找程式碼本身錯誤的程式。它可以在找出錯誤之後，將錯誤類型和錯誤位置顯示給程式開發者看；有的可以用於分析宣告的變數狀態、呼叫函數的次數、資料的流量控制等；此外，它能夠設立中止點 (breakpoint) 讓程式到進行到某個步驟即暫停，並逐行執行 (execute a line at a time)，開發者可以緩慢逼近錯誤發生的時機，並且有更多資訊可以找出錯誤的原因。如欲啟動，通常會加在編譯指令裡。
 
