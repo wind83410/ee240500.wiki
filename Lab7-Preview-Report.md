@@ -4,7 +4,7 @@
 *    [System emulator](#system-emulator)
 
 <h3 id="SystemEmu">System Emulator</h3>
-　　Emulator 是能讓一個計算機系統去模擬 ("emulate") 另外一種計算機系統的硬體或軟體，其中模擬者稱為 host，而被模擬者稱作 guest。只要是專為 guest 設計給的軟體在 Emulator 上都可以使用。比如小時候常用來玩 GAMEBOY 遊戲的 GBA Emulator、在 Windows 裡裝有 Ubuntu 的 Virtual Machine 等。
+　　Emulator 是能讓一個計算機系統去模擬 ("emulate") 另外一種計算機系統的硬體或軟體，其中模擬者稱為 host，而被模擬者稱作 guest。只要是專為 guest 設計給的軟體在 Emulator 上都可以使用。比如小時候常用來玩 GAMEBOY 遊戲的 GBA Emulator，以及 Virtual Machine 等。
 
 *    好處
 
