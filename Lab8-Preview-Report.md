@@ -1,4 +1,8 @@
 #Lab8 Preview Report
+###Topics
+*    GPIO
+*    Linux device driver
+*    I2S
 
 <h3>GPIO</h3>
 　　GPIO 全名為 General-purpose input/output，指在積體電路裡，運行中可由使用者控制的接腳 (pin)，顧名思義 GPIO pin 沒有特定的設計目的，其使用端看使用者如何操作。常見於多功能晶片、接腳較少的設備，以及嵌入式應用（如 Arduino 和 Rasberry Pi）。<br/>
