@@ -1,4 +1,4 @@
-#lab9 Preview Report
+#Lab9 Preview Report
 ###Topic
 *    Programming microcontroller board
 
