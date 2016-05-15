@@ -23,5 +23,9 @@
 3.    Speaker(蜂鳴器)  
 4.    LED(七段顯示器)  
 5.    Ultrasound distance(超音波)*2  
-  
-*    **Schematic or flow diagram of my system**  
+
+*    **工作分配**
+
+    *    陳德暉：超音波感應、蜂鳴器
+    *    黃弈豪：馬達控制、七段顯示器
+    *    合作：路線規劃
