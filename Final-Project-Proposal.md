@@ -16,7 +16,6 @@
 5. 七段顯示器：離開停靠地點時會倒數計時
 
 *    **List of software or hardware components**
-硬體:
   
 1.    Boe-Bot Robot(車子)  
 2.    Nitrogen6x(板子，伺服器提供應用服務)  
